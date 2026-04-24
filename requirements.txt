@@ -1,0 +1,17 @@
+# Core LLM — free tier, no credit card required
+groq>=0.9.0
+
+# MCP protocol — tool server + FastMCP helper
+mcp>=1.0.0
+
+# Free financial data (no API key needed)
+yfinance>=0.2.40
+
+# RSS news parsing (no API key needed)
+feedparser>=6.0.11
+
+# Web UI
+gradio>=4.40.0
+
+# Env management
+python-dotenv>=1.0.0
